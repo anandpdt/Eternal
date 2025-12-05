@@ -1,0 +1,14 @@
+{
+  "name": "local-inventory-server-sse",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server-sse.js",
+  "scripts": {
+    "start": "node server-sse.js"
+  },
+  "dependencies": {
+    "chokidar": "^3.5.3",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
